@@ -376,7 +376,7 @@ function frame(now) {
   for (const e of els) if (e.b > .01) {
     g.globalAlpha = Math.min(1, e.b); g.globalCompositeOperation = "lighter";
     g.drawImage(e.spr[pal], e.sx, e.sy);
-  }
+  }i
   g.globalAlpha = 1; g.globalCompositeOperation = "source-over"; g.drawImage(clips, 0, 0);
   // sparks from touching the glass
   g.globalCompositeOperation = "lighter";
